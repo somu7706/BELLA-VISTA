@@ -1,0 +1,121 @@
+/**
+ * RESET
+ *
+ * @format
+ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.header {
+  background: #0d0e41;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://source.unsplash.com/1600x900/?italian-restaurant") center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+}
+
+/* MENU SIDE SCROLL */
+.menu {
+  padding: 6rem 0;
+  background: #f4f6fa;
+}
+
+.menu-scroll-wrapper {
+  overflow-x: auto;
+  padding: 1rem;
+}
+
+.menu-scroll {
+  display: flex;
+  gap: 1.5rem;
+  animation: autoScroll 30s linear infinite;
+}
+
+.menu-card {
+  min-width: 260px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.menu-card h4 {
+  margin: 10px 0;
+}
+
+.menu-card span {
+  display: block;
+  font-weight: bold;
+  color: #e74c3c;
+  margin-bottom: 10px;
+}
+.menu-card :hover {
+  scroll-snap-type: none;
+}
+/* AUTO SCROLL */
+@keyframes autoScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.hero {
+  height: 100vh;
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://assets.cntraveller.in/photos/67985aac96bfbfd59f388daf/master/w_1600%2Cc_limit/Exclusive%2520Image%2520of%2520PART%2520TWO%2520Bengaluru%2520X%2520CNT%2520India%2520-%25204.jpg")
+      center / cover no-repeat;
+}
+.hero-content {
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero-content h2 {
+  font-size: 3.8rem;
+  letter-spacing: 2px;
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.8);
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.7);
+}

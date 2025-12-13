@@ -1,0 +1,287 @@
+<!-- @format -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bella Vista Restaurant</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+          <a class="navbar-brand" href="#">
+            <h1>Bella Vista</h1>
+            <span class="tagline">Authentic Italian Cuisine</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto gap-3">
+              <li class="nav-item">
+                <a class="nav-link" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#menu">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Welcome to Bella Vista</h2>
+        <p>Experience the authentic taste of Italy in the heart of the city.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">View Menu</a>
+          <a href="#contact" class="btn btn-secondary">Make Reservation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU WITH SIDE SCROLL -->
+    <section id="menu" class="menu">
+      <div class="container">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-subtitle">Swipe sideways to explore our dishes</p>
+      </div>
+
+      <!-- SIDE SCROLL -->
+      <div class="menu-scroll-wrapper">
+        <div class="menu-scroll">
+          <div class="menu-card">
+            <img
+              src="https://www.thespruceeats.com/thmb/IrhoZPJRJ5v0vC3Lb_XFfTjAXTo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/fresh-tomato-and-basil-bruschetta-2238401_hero_01-a5a087252af045c2813a166ceac39a54.jpg"
+            />
+            <h4>Bruschetta Italiana</h4>
+            <p>Fresh tomatoes, basil & mozzarella</p>
+            <span>$12</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://www.allrecipes.com/thmb/9aWCdbfttLcsW2dFQWwVQBGJM3E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/AR-236973-CreamyAlfredoSauce-0238-4x3-1-01e7091f47ae452d991abe32cbed5921.jpg"
+            />
+            <h4>Classic Alfredo Pasta</h4>
+            <p>Creamy parmesan sauce</p>
+            <span>$18</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://cdn.direct-fireplaces.com/wp-content/uploads/sites/4/2023/06/AdobeStock_276506392-1-scaled.jpeg"
+            />
+            <h4>Wood Fired Pizza</h4>
+            <p>Crispy crust & fresh toppings</p>
+            <span>$20</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://www.fifteenspatulas.com/wp-content/uploads/2021/04/Italian-Antipasto-Platter.jpg"
+            />
+            <h4>Antipasto Platter</h4>
+            <p>Cheese, meats & olives</p>
+            <span>$22</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://www.giallozafferano.com/images/260-26067/Tiramisu_1200x800.jpg"
+            />
+            <h4>Tiramisu</h4>
+            <p>Classic Italian dessert</p>
+            <span>$14</span>
+          </div>
+          <div class="menu-card">
+            <img
+              src="https://www.skinnytaste.com/wp-content/uploads/2019/10/Spaghetti-Carbonara-5.jpg"
+            />
+            <h4>Spaghetti Carbonara</h4>
+            <p>Egg, cheese, pancetta & black pepper</p>
+            <span>$19</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVM0YBiwSPkoC8K0ROXQifbolB4bPOp3dUHw&s"
+            />
+            <h4>Lasagna Bolognese</h4>
+            <p>Layers of pasta, meat sauce & cheese</p>
+            <span>$21</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCA-Fo4wkYkm9WRn0TrK-9JU4SGZrVDZMhsA&s"
+            />
+            <h4>Risotto Milanese</h4>
+            <p>Creamy saffron-infused risotto</p>
+            <span>$20</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://www.giallozafferano.com/images/260-26061/Fettuccine-Alfredo_1200x800.jpg"
+            />
+            <h4>Fettuccine Alfredo</h4>
+            <p>Rich cream sauce with parmesan</p>
+            <span>$18</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://www.onceuponachef.com/images/2022/10/chicken-parmesan.jpg"
+            />
+            <h4>Chicken Parmesan</h4>
+            <p>Crispy chicken, marinara & mozzarella</p>
+            <span>$23</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://www.allrecipes.com/thmb/NlP50cO2BjJdN4uGvl5JhW0Rx2A=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/AR-72567-Panna-cotta-ddmfs-4x3-14ae724a2a8e4ca3a79c5e27b2b61994.jpg"
+            />
+            <h4>Panna Cotta</h4>
+            <p>Silky vanilla cream dessert</p>
+            <span>$13</span>
+          </div>
+
+          <div class="menu-card">
+            <img src="https://i.ytimg.com/vi/ZxZO9wdOHPU/sddefault.jpg" />
+            <h4>Garlic Bread</h4>
+            <p>Toasted bread with garlic butter</p>
+            <span>$10</span>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://cdn.loveandlemons.com/wp-content/uploads/2021/11/minestrone-soup-500x375.jpg"
+            />
+            <h4>Minestrone Soup</h4>
+            <p>Classic Italian vegetable soup</p>
+            <span>$11</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">About Bella Vista</h2>
+
+        <div class="row align-items-center g-5">
+          <!-- TEXT -->
+          <div class="col-lg-6">
+            <h3 class="mb-3">Our Story</h3>
+            <p class="text-muted fs-5">
+              Bella Vista began as a small family kitchen with a big dream — to
+              share the warmth and flavors of true Italian cooking. Every dish
+              we serve is inspired by tradition, crafted with passion, and
+              presented with modern elegance.
+            </p>
+            <p class="text-muted">
+              From handcrafted pastas to wood-fired pizzas, we believe food is
+              not just about taste — it’s about bringing people together.
+            </p>
+          </div>
+
+          <!-- IMAGE -->
+          <div class="col-lg-6 text-center">
+            <img
+              src="https://assets.cntraveller.in/photos/67985aac96bfbfd59f388daf/master/w_1600%2Cc_limit/Exclusive%2520Image%2520of%2520PART%2520TWO%2520Bengaluru%2520X%2520CNT%2520India%2520-%25204.jpg"
+              class="img-fluid rounded shadow-lg"
+              alt="Bella Vista Restaurant Interior"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact py-5 bg-light">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">Contact Us</h2>
+        <div class="row g-5">
+          <!-- CONTACT INFO -->
+          <div class="col-lg-5">
+            <div class="p-4 bg-white rounded shadow-sm h-100">
+              <h4 class="mb-3">Get in Touch</h4>
+              <p><strong>📍 Address:</strong> Hyderabad, India</p>
+              <p><strong>📞 Phone:</strong> +91 7075267357</p>
+              <p><strong>✉️ Email:</strong> bellavista@gmail.com</p>
+              <p class="text-muted mt-3">
+                We’re happy to help with reservations, events, or any questions.
+              </p>
+            </div>
+          </div>
+          <!-- CONTACT FORM -->
+          <div class="col-lg-7">
+            <div class="p-4 bg-white rounded shadow-sm">
+              <form class="contact-form">
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <textarea
+                    class="form-control"
+                    rows="4"
+                    placeholder="Your Message"
+                    required
+                  ></textarea>
+                </div>
+                <button class="btn btn-primary px-4">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
